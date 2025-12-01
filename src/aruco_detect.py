@@ -67,7 +67,7 @@ for file_name in file_names:
     #best_adaptive_thresh = 9
     #highest_number_of_markers = 0
     dict_of_detected_markers = {}
-    for adaptiveThresh in range(3,18):
+    for adaptiveThresh in range(5,15):
         parameters.adaptiveThreshConstant = adaptiveThresh
         arucoDetector = cv2.aruco.ArucoDetector(dictionary, parameters)
         corners, ids, rejected = arucoDetector.detectMarkers(image)
